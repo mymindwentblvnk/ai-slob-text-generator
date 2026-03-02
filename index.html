@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Slob Text Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎨 AI Slob Text Generator</h1>
+            <p class="subtitle">Misspell text like an AI image generator would</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <label for="input-text">Enter your text:</label>
+                <textarea
+                    id="input-text"
+                    placeholder="Type something here..."
+                    rows="4"
+                ></textarea>
+            </div>
+
+            <div class="controls">
+                <button id="generate-btn" class="btn-primary">Generate Misspelling</button>
+                <div class="slider-container">
+                    <label for="chaos-level">Chaos Level: <span id="chaos-value">50</span>%</label>
+                    <input type="range" id="chaos-level" min="0" max="100" value="50">
+                </div>
+            </div>
+
+            <div class="output-section">
+                <div class="output-header">
+                    <label>AI-Generated Result:</label>
+                    <button id="copy-btn" class="btn-secondary" style="display: none;">Copy</button>
+                </div>
+                <div id="output-text" class="output-box">
+                    Your misspelled text will appear here...
+                </div>
+            </div>
+
+            <div class="info">
+                <p><strong>How it works:</strong> This generator simulates common mistakes AI image generators make when rendering text, including:</p>
+                <ul>
+                    <li>Random letter swaps and duplications</li>
+                    <li>Inserting or removing letters</li>
+                    <li>Mixing up letter order</li>
+                    <li>Using similar-looking characters</li>
+                </ul>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
